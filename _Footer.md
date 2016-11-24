@@ -1,0 +1,1 @@
+For the time being, Finley's DIY projects can be found at: [Finley Experience: DIY] (http://diy.finleyexperience.com).
